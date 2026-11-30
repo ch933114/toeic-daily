@@ -199,6 +199,10 @@ onMounted(loadWrongWords)
         <span class="brand-mark">T</span>
         <span>TOEIC<span class="brand-light"> DAILY</span></span>
       </a>
+      <nav class="main-nav" aria-label="主要導覽">
+        <RouterLink to="/">單字練習</RouterLink>
+        <RouterLink to="/listening">短句聽力</RouterLink>
+      </nav>
       <div class="topbar-right">
         <span class="streak-label"><span aria-hidden="true">✦</span> 每天一點，穩定進步</span>
         <button class="wrong-book-link" type="button" @click="toggleExpanded('book')">
