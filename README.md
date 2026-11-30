@@ -46,3 +46,10 @@ npm run build
 ```sh
 npm run lint
 ```
+
+### Deploy to GitHub Pages
+
+The GitHub Actions workflow deploys the site whenever changes are pushed to `main`.
+In the repository settings, open **Settings → Pages** and set **Build and deployment → Source** to **GitHub Actions**.
+
+The site will be available at `https://<username>.github.io/toeic-daily/`. The Vite base path is configured for the `toeic-daily` repository, and the workflow publishes a `404.html` fallback for Vue Router routes.
