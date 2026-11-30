@@ -2,6 +2,16 @@ import type { VocabularyExample } from '../vocabulary-types'
 
 export const examples: VocabularyExample[] = [
   {
+    id: 'terms and conditions',
+    sentence: 'Please review the terms and conditions before signing the agreement.',
+    sentenceTranslation: '簽署協議前請詳閱條款與條件。',
+  },
+  {
+    id: 'renew',
+    sentence: 'The firm decided to renew the lease for another year.',
+    sentenceTranslation: '公司決定將租約續約一年。',
+  },
+  {
     id: 'contract',
     sentence: 'Both parties signed the contract yesterday.',
     sentenceTranslation: '雙方昨天簽署了合約。',

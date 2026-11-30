@@ -2,6 +2,16 @@ import type { VocabularyExample } from '../vocabulary-types'
 
 export const examples: VocabularyExample[] = [
   {
+    id: 'assembly line',
+    sentence: 'The factory stopped the assembly line to repair a conveyor belt.',
+    sentenceTranslation: '工廠停下組裝線以修理輸送帶。',
+  },
+  {
+    id: 'output',
+    sentence: 'The new equipment increased the factory’s output by twenty percent.',
+    sentenceTranslation: '新設備使工廠產量提高了百分之二十。',
+  },
+  {
     id: 'manufacture',
     sentence: 'This facility manufactures parts for electric vehicles.',
     sentenceTranslation: '這座工廠製造電動車零件。',

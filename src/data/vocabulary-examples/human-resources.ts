@@ -2,6 +2,16 @@ import type { VocabularyExample } from '../vocabulary-types'
 
 export const examples: VocabularyExample[] = [
   {
+    id: 'probation',
+    sentence: 'The new employee will be reviewed after a three-month probation period.',
+    sentenceTranslation: '新進員工的試用期為三個月，屆時將接受考核。',
+  },
+  {
+    id: 'reference',
+    sentence: 'Please provide a professional reference from your previous supervisor.',
+    sentenceTranslation: '請提供一位前主管作為專業推薦人。',
+  },
+  {
     id: 'applicant',
     sentence: 'Each applicant must submit a résumé by Friday.',
     sentenceTranslation: '每位應徵者都必須在星期五前提交履歷。',

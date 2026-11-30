@@ -2,6 +2,16 @@ import type { VocabularyExample } from '../vocabulary-types'
 
 export const examples: VocabularyExample[] = [
   {
+    id: 'quote',
+    sentence: 'The supplier provided a quote for the new office equipment.',
+    sentenceTranslation: '供應商提供了新辦公設備的報價。',
+  },
+  {
+    id: 'backorder',
+    sentence: 'The printer was on backorder until next week.',
+    sentenceTranslation: '這台印表機缺貨待補到下週。',
+  },
+  {
     id: 'invoice',
     sentence: 'Please send the invoice to our accounting department.',
     sentenceTranslation: '請將請款單寄給我們的會計部門。',
