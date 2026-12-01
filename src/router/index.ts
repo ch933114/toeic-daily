@@ -15,6 +15,11 @@ const router = createRouter({
       component: () => import('../views/ListeningView.vue'),
     },
     {
+      path: '/speaking',
+      name: 'speaking',
+      component: () => import('../views/SpeakingView.vue'),
+    },
+    {
       path: '/about',
       name: 'about',
       // route level code-splitting
